@@ -30,7 +30,7 @@
 - build: pin the Elixir and Grafana base images by digest (#6019 - @JakobLichterfeld)
 - ci: clean up untagged GHCR images on a daily schedule instead of on every closed pull request, so that package-wide cleanup no longer depends on unrelated pull requests closing (#6020, #6021 - @JakobLichterfeld)
 - build(deps): update flake.lock (#6018)
-- build(nix): build with nixpkgs 26.11, since 26.05 reaches its end of life on 30 November 2026 (#6023 - @gileri, @JakobLichterfeld)
+- build(nix): build with nixpkgs 26.11, since 26.05 reaches its end of life on 3 December 2026 (#6023 - @gileri, @JakobLichterfeld)
 
 #### Dashboards
 
